@@ -1,0 +1,9 @@
+Dockerfile
+node_modules
+.dockerignore
+docker_commands.txt
+docker_compose_commands.txt
+docker-compose.yaml
+.git
+.gitignore
+docker-compose*

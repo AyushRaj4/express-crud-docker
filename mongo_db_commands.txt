@@ -1,0 +1,13 @@
+Command (all these commands except 1st one are run in mongodb bash):-
+1. mongosh -u "username" -p "password"
+2. show dbs
+3. use db_name
+4. db.createCollection("collection_name")
+5. show collections
+
+What they do?
+1. login to mongodb bash using credentials
+2. show all databses created in mongodb
+3. create and use databse
+4. create collection in a database
+5. show all collections in a database
